@@ -605,4 +605,12 @@ embeddings with automatic C<lm_head.weight> untying), and writes
 C<model.safetensors>, C<hf_quant_config.json>, and an updated C<config.json>
 suitable for TensorRT Edge-LLM.
 
+=head1 FUNCTIONS AND METHODS
+
+=head2 quantize_checkpoint
+
+=for ref
+
+C<quantize_checkpoint> in L<PDL::ML::Quantize::Checkpoint> (Stream-quantize HuggingFace Safetensors checkpoints into ModelOpt layout).
+
 =cut

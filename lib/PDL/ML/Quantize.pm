@@ -589,6 +589,110 @@ C<BF16>, C<FP16>, C<FP8 E4M3>, NVIDIA Blackwell C<NVFP4> (E2M1 with
 FP8 E4M3 micro-block scales), OCP C<MXFP4> (E2M1 with E8M0 scales),
 symmetric C<INT8>, and GGML C<Q4_0>/C<Q8_0>.
 
+=head1 FUNCTIONS AND METHODS
+
+=head2 to_bf16
+
+=for ref
+
+C<to_bf16> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 from_bf16
+
+=for ref
+
+C<from_bf16> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 to_fp16
+
+=for ref
+
+C<to_fp16> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 from_fp16
+
+=for ref
+
+C<from_fp16> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 quantize_int8
+
+=for ref
+
+C<quantize_int8> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 dequantize_int8
+
+=for ref
+
+C<dequantize_int8> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 to_fp8_e4m3
+
+=for ref
+
+C<to_fp8_e4m3> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 quantize_fp8_e4m3
+
+=for ref
+
+C<quantize_fp8_e4m3> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 dequantize_fp8_e4m3
+
+=for ref
+
+C<dequantize_fp8_e4m3> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 quantize_nvfp4
+
+=for ref
+
+C<quantize_nvfp4> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 dequantize_nvfp4
+
+=for ref
+
+C<dequantize_nvfp4> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 quantize_mxfp4
+
+=for ref
+
+C<quantize_mxfp4> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 dequantize_mxfp4
+
+=for ref
+
+C<dequantize_mxfp4> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 quantize_q4_0
+
+=for ref
+
+C<quantize_q4_0> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 dequantize_q4_0
+
+=for ref
+
+C<dequantize_q4_0> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 quantize_q8_0
+
+=for ref
+
+C<quantize_q8_0> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
+=head2 dequantize_q8_0
+
+=for ref
+
+C<dequantize_q8_0> in L<PDL::ML::Quantize> (Post-training quantization (BF16, FP16, FP8, NVFP4, MXFP4, INT8, Q4_0/Q8_0) for PDL ndarrays).
+
 =head1 COPYRIGHT AND LICENSE
 
 Copyright (c) 2026 by Google LLC.

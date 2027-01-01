@@ -32,6 +32,32 @@ Implements NVIDIA Blackwell NVFP4 quantization with per-ndarray FP32
 macro-scaling, block-16 FP8-range micro-scales, E2M1 codebook mapping,
 and 2-values-per-byte nibble packing using vectorized C<PDL> ops.
 
+=head1 FUNCTIONS AND METHODS
+
+=head2 nvfp4_tensor_scale
+
+=for ref
+
+C<nvfp4_tensor_scale> in L<PDL::ML::Quantize::NVFP4> (Vectorized Blackwell NVFP4 (E2M1 + dual-level scaling) in PDL).
+
+=head2 quantize_nvfp4
+
+=for ref
+
+C<quantize_nvfp4> in L<PDL::ML::Quantize::NVFP4> (Vectorized Blackwell NVFP4 (E2M1 + dual-level scaling) in PDL).
+
+=head2 dequantize_nvfp4
+
+=for ref
+
+C<dequantize_nvfp4> in L<PDL::ML::Quantize::NVFP4> (Vectorized Blackwell NVFP4 (E2M1 + dual-level scaling) in PDL).
+
+=head2 quantize_nvfp4_modelopt
+
+=for ref
+
+C<quantize_nvfp4_modelopt> in L<PDL::ML::Quantize::NVFP4> (Vectorized Blackwell NVFP4 (E2M1 + dual-level scaling) in PDL).
+
 =cut
 
 sub nvfp4_tensor_scale {
