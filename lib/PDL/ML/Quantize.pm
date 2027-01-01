@@ -589,7 +589,7 @@ C<BF16>, C<FP16>, C<FP8 E4M3>, NVIDIA Blackwell C<NVFP4> (E2M1 with
 FP8 E4M3 micro-block scales), OCP C<MXFP4> (E2M1 with E8M0 scales),
 symmetric C<INT8>, and GGML C<Q4_0>/C<Q8_0>.
 
-=head1 FUNCTIONS AND METHODS
+=head1 FUNCTIONS
 
 =head2 to_bf16
 

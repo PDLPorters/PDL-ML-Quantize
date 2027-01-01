@@ -32,7 +32,7 @@ Implements NVIDIA Blackwell NVFP4 quantization with per-ndarray FP32
 macro-scaling, block-16 FP8-range micro-scales, E2M1 codebook mapping,
 and 2-values-per-byte nibble packing using vectorized C<PDL> ops.
 
-=head1 FUNCTIONS AND METHODS
+=head1 FUNCTIONS
 
 =head2 nvfp4_tensor_scale
 

@@ -27,7 +27,7 @@ PDL::ML::Quantize::AWQ - Vectorized Activation-Aware Weight Quantization (AWQ) i
 Implements chunked, fully vectorized AWQ scale search and symmetric
 group-wise INT4 weight quantization/dequantization over C<PDL> ndarrays.
 
-=head1 FUNCTIONS AND METHODS
+=head1 FUNCTIONS
 
 =head2 search_awq_scales
 

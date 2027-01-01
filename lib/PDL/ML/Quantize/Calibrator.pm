@@ -18,7 +18,7 @@ Accumulates per-ndarray C<amax> (for NVFP4/FP8 static scaling) and
 per-channel C<mean(|x|)> (for AWQ/SmoothQuant) in constant memory per
 layer, enabling layer-by-layer calibration of 100B+ parameter models.
 
-=head1 FUNCTIONS AND METHODS
+=head1 FUNCTIONS
 
 =head2 new
 

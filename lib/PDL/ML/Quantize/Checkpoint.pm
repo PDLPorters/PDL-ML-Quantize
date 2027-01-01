@@ -605,7 +605,7 @@ embeddings with automatic C<lm_head.weight> untying), and writes
 C<model.safetensors>, C<hf_quant_config.json>, and an updated C<config.json>
 suitable for TensorRT Edge-LLM.
 
-=head1 FUNCTIONS AND METHODS
+=head1 FUNCTIONS
 
 =head2 quantize_checkpoint
 
